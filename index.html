@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Aligned Life Co. — Internal</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#1B2A4A;--peony:#C2738A;--sage:#4A7C6F;--amber:#C4895A;--plum:#7A5C7A;--linen:#F5EFE6;--warm:#FDFAF6;--cream:#F7EEF1;--text:#1B2A4A;--text2:#7A6E65;--text3:#B0A49A;--border:#E8E0D5;--border2:#D5CABF}
+body{font-family:'DM Sans',sans-serif;background:var(--linen);color:var(--text);min-height:100vh}
+.hdr{background:var(--navy);padding:2rem 2rem 1.75rem;position:relative;overflow:hidden}
+.orb{position:absolute;border-radius:50%;pointer-events:none}
+.hdr-inner{position:relative;z-index:1;max-width:920px;margin:0 auto}
+.hdr-brand{font-size:10px;letter-spacing:.22em;color:var(--peony);text-transform:uppercase;margin-bottom:.4rem;font-family:'Cormorant Garamond',serif}
+.hdr-title{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:500;color:#fff;line-height:1.15;margin-bottom:.2rem}
+.hdr-title em{font-style:italic;color:var(--peony)}
+.hdr-sub{font-size:11px;color:rgba(255,255,255,.35)}
+.back{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:rgba(255,255,255,.35);text-decoration:none;margin-bottom:1rem;transition:color .12s}
+.back:hover{color:rgba(255,255,255,.65)}
+.main{max-width:920px;margin:0 auto;padding:1.75rem 1.25rem 4rem}
+.section-label{font-size:10px;font-weight:500;color:var(--text3);letter-spacing:.12em;text-transform:uppercase;margin:1.75rem 0 .75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.25rem 1.4rem;text-decoration:none;display:block;transition:border-color .15s,transform .12s;position:relative;overflow:hidden}
+.card:hover{border-color:var(--border2);transform:translateY(-1px)}
+.card-stripe{position:absolute;top:0;left:0;right:0;height:3px}
+.card-eyebrow{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-bottom:.5rem}
+.card-title{font-size:14px;font-weight:500;color:var(--text);margin-bottom:.3rem}
+.card-desc{font-size:12px;color:var(--text2);line-height:1.55}
+.card-arrow{position:absolute;bottom:1rem;right:1.1rem;font-size:14px;color:var(--border2);transition:color .15s}
+.card:hover .card-arrow{color:var(--peony)}
+.status-row{display:flex;gap:8px;margin-top:.6rem;flex-wrap:wrap}
+.status-badge{font-size:10px;padding:2px 8px;border-radius:99px}
+.links-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.25rem;margin-top:10px}
+.links-title{font-size:13px;font-weight:500;color:var(--text);margin-bottom:.75rem}
+.links-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px}
+.li{display:flex;align-items:center;gap:8px;padding:.55rem .8rem;background:var(--linen);border-radius:8px;text-decoration:none;transition:background .12s}
+.li:hover{background:var(--cream)}
+.ld{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.lt{font-size:12px;color:var(--text2)}
+.li:hover .lt{color:var(--navy)}
+.tagline{font-family:'Cormorant Garamond',serif;font-size:15px;font-style:italic;color:rgba(255,255,255,.35);margin-top:.4rem}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <div class="orb" style="width:320px;height:320px;background:var(--peony);opacity:.09;top:-80px;right:-60px"></div>
+  <div class="orb" style="width:180px;height:180px;background:var(--sage);opacity:.08;bottom:-30px;left:28%"></div>
+  <div class="hdr-inner">
+    <a class="back" href="../index.html">← hub</a>
+    <div class="hdr-brand">Aligned Life Co. — Internal</div>
+    <div class="hdr-title">Aligned <em>Life Co.</em></div>
+    <div class="tagline">Get clear. Get aligned. Get moving.</div>
+  </div>
+</div>
+
+<div class="main">
+
+  <div class="section-label">Command center</div>
+  <div class="grid">
+    <a class="card" href="command-center.html">
+      <div class="card-stripe" style="background:var(--navy)"></div>
+      <div class="card-eyebrow">All projects</div>
+      <div class="card-title">Rebecca's command center</div>
+      <div class="card-desc">Every project, task, and pillar. Full life and business dashboard.</div>
+      <div class="card-arrow">→</div>
+    </a>
+  </div>
+
+  <div class="section-label">Product — The System</div>
+  <div class="grid">
+    <a class="card" href="workbook.html">
+      <div class="card-stripe" style="background:var(--navy)"></div>
+      <div class="card-eyebrow">Part 1</div>
+      <div class="card-title">The Workbook</div>
+      <div class="card-desc">10 sections. Faith, Heart, Story, Wounds, Gifts, Wiring, People, Spiritual Gifts, Purpose, Final.</div>
+      <div class="status-row"><span class="status-badge" style="background:#EDF5F0;color:#2A6B4A">Complete</span><span class="status-badge" style="background:#FDF4EC;color:#8B5A2A">Needs: What God Says About You</span></div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="lifeplan.html">
+      <div class="card-stripe" style="background:var(--peony)"></div>
+      <div class="card-eyebrow">Part 2</div>
+      <div class="card-title">The Life Plan</div>
+      <div class="card-desc">12 sections including Life Wheel, Pillars, Vision, Legacy, Goals, Roles, Finances, Health.</div>
+      <div class="status-row"><span class="status-badge" style="background:#EDF5F0;color:#2A6B4A">Complete</span><span class="status-badge" style="background:#FDF4EC;color:#8B5A2A">Needs: Values, True Aim, Anti-Vision</span></div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="planner.html">
+      <div class="card-stripe" style="background:var(--amber)"></div>
+      <div class="card-eyebrow">Part 3</div>
+      <div class="card-title">The Planner</div>
+      <div class="card-desc">Q2 master PDF merge needed. Daily pages separate. Discbound, 5.5×8.5", Peony color.</div>
+      <div class="status-row"><span class="status-badge" style="background:#FDF0F2;color:#8B3350">Q2 PDF not built yet</span></div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="extras.html">
+      <div class="card-stripe" style="background:var(--plum)"></div>
+      <div class="card-eyebrow">Bonus</div>
+      <div class="card-title">Prayer & Spirit + Extras</div>
+      <div class="card-desc">Loose punched pages, dividers, extras. All need brand update.</div>
+      <div class="status-row"><span class="status-badge" style="background:#FDF4EC;color:#8B5A2A">Needs brand refresh</span></div>
+      <div class="card-arrow">→</div>
+    </a>
+  </div>
+
+  <div class="section-label">Launch</div>
+  <div class="grid">
+    <a class="card" href="launch.html">
+      <div class="card-stripe" style="background:var(--sage)"></div>
+      <div class="card-eyebrow">Q2 launch</div>
+      <div class="card-title">Launch checklist</div>
+      <div class="card-desc">Everything needed before the Q2 planner goes live. GHL, Staples test print, pricing.</div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="pricing.html">
+      <div class="card-stripe" style="background:var(--amber)"></div>
+      <div class="card-eyebrow">Business model</div>
+      <div class="card-title">Pricing & products</div>
+      <div class="card-desc">Digital $27 · Physical $67 · Bundle $77+$17/mo · Membership $17/mo · Founding $12/mo</div>
+      <div class="card-arrow">→</div>
+    </a>
+    <a class="card" href="hostkit.html">
+      <div class="card-stripe" style="background:var(--peony)"></div>
+      <div class="card-eyebrow">Scale</div>
+      <div class="card-title">Host Kit model</div>
+      <div class="card-desc">Facilitator guide for women running the system with 5–8 women in their home.</div>
+      <div class="status-row"><span class="status-badge" style="background:#FDF0F2;color:#8B3350">Not started</span></div>
+      <div class="card-arrow">→</div>
+    </a>
+  </div>
+
+  <div class="links-card">
+    <div class="links-title">Quick links</div>
+    <div class="links-grid">
+      <a class="li" href="../index.html"><div class="ld" style="background:var(--navy)"></div><span class="lt">← Back to hub</span></a>
+      <a class="li" href="https://mail.google.com" target="_blank"><div class="ld" style="background:var(--peony)"></div><span class="lt">Gmail</span></a>
+      <a class="li" href="https://github.com" target="_blank"><div class="ld" style="background:var(--text2)"></div><span class="lt">GitHub</span></a>
+      <a class="li" href="https://dash.cloudflare.com" target="_blank"><div class="ld" style="background:var(--amber)"></div><span class="lt">Cloudflare</span></a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
